@@ -11,6 +11,9 @@
 import { createDeepAgent } from "deepagents";
 
 const agent = createDeepAgent({
+  // Allow overriding the model via env (e.g. an Anthropic-compatible endpoint
+  // that only serves its own model names).
+  ...(process.env.DEEPAGENTS_MODEL ? { model: process.env.DEEPAGENTS_MODEL } : {}),
   systemPrompt: "You are a helpful research assistant",
   subagents: [
     {
@@ -24,7 +27,11 @@ const agent = createDeepAgent({
 for await (const [namespace, chunk] of await agent.stream(
   {
     messages: [
-      { role: "user", content: "Research quantum computing advances" },
+      {
+        role: "user",
+        content:
+          "Use the researcher subagent via the task tool to research quantum computing advances, then summarize its findings.",
+      },
     ],
   },
   {
