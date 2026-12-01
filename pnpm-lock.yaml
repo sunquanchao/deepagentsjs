@@ -899,9 +899,6 @@ importers:
       '@tsconfig/recommended':
         specifier: ^1.0.13
         version: 1.0.13
-      '@types/dedent':
-        specifier: ^1.7.2
-        version: 1.7.2
       '@types/estree':
         specifier: ^1.0.8
         version: 1.0.10
@@ -2260,10 +2257,6 @@ packages:
 
   '@types/chai@5.2.3':
     resolution: {integrity: sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA==}
-
-  '@types/dedent@1.7.2':
-    resolution: {integrity: sha512-iSPTrLlAygLy7ivCyumME9eHkXb/yFZh4BN8nnOQrhixed8aUGgwNESEwe+zTg9wwBS1AMoOrk17YSy5kIN0hw==}
-    deprecated: This is a stub types definition. dedent provides its own type definitions, so you do not need this installed.
 
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
@@ -5202,12 +5195,6 @@ snapshots:
     dependencies:
       '@types/deep-eql': 4.0.2
       assertion-error: 2.0.1
-
-  '@types/dedent@1.7.2':
-    dependencies:
-      dedent: 1.7.2
-    transitivePeerDependencies:
-      - babel-plugin-macros
 
   '@types/deep-eql@4.0.2': {}
 
